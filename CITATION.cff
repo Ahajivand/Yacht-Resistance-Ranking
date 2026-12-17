@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this analysis code, please cite the archived software release used for your results."
+type: software
+title: "Ranking Sailing-Yacht Hulls by Resistance with Limited Geometry"
+authors:
+  - family-names: "Khorsandi"
+    given-names: "Poorya"
+    affiliation: "Khorramshahr University of Marine Science and Technology"
+  - family-names: "Hajivand"
+    given-names: "Ahmad"
+    affiliation: "Khorramshahr University of Marine Science and Technology"
+repository-code: "https://github.com/Ahajivand/Yacht-Resistance-Ranking"
+abstract: >-
+  Python code for evaluating how hull geometry affects paired resistance
+  rankings of sailing yachts. The analysis covers grouped validation,
+  decision regret, sensitivity to force differences and transfer from
+  Delft to the US Sailing and Il Moro di Venezia series.
+keywords:
+  - "sailing yachts"
+  - "hull resistance"
+  - "Delft Systematic Yacht Hull Series"
+  - "grouped cross-validation"
+  - "decision regret"
